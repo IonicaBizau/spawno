@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Creates the child process.
 
 #### Params
-
 - **string** `command`: The command you want to run.
 - **Array** `args`: The command arguments.
 - **object** `options`: The options to pass to the `spawn` function extended with:
@@ -22,7 +21,6 @@ Creates the child process.
 The promise interface.
 
 #### Params
-
 - **string** `command`: The command you want to run.
 - **Array** `args`: The command arguments.
 - **object** `options`: The options to pass to the `spawn` function.
